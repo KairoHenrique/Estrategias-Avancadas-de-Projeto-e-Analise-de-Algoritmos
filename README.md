@@ -1,3 +1,5 @@
+<p align="center"><b>🇧🇷 Português</b> · <a href="README.en.md">🇺🇸 English</a> · <a href="README.es.md">🇪🇸 Español</a></p>
+
 # Tema 6: Problemas NP-Completos e Aproximações
 
 [![CI Testes Unitários](https://github.com/KairoHenrique/Estrategias-Avancadas-de-Projeto-e-Analise-de-Algoritmos/actions/workflows/tests.yml/badge.svg)](https://github.com/KairoHenrique/Estrategias-Avancadas-de-Projeto-e-Analise-de-Algoritmos/actions)
